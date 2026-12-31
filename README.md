@@ -32,12 +32,6 @@
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=sudeeptobhakat&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sudeeptobhakat&theme=github-dark&mode=dark" alt="sudeepto_bhakat's GitHub Trophies" />
-</p>
-<p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=sudeeptobhakat&theme=github-dark&mode=dark" alt="sudeeptobhakat's Activity Graph" />
 </p>
 
